@@ -36,6 +36,10 @@ class Handler(BaseHTTPRequestHandler):
     def do_OPTIONS(self): self._send(204, {})
     def do_GET(self):
         u = urlparse(self.path)
+        if u.path in ("/", ""):
+            self.send_response(302)
+            self.send_header("Location", "https://abdullatif05.github.io/order-block-website/")
+            self.end_headers(); return
         if u.path == "/health":
             return self._send(200, {"ok": True, "broker": "kotak-neo", "logged_in": client is not None})
         if u.path == "/quotes":

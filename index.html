@@ -84,7 +84,7 @@ section{padding:92px 0}.kicker{color:var(--green);font:800 13px "JetBrains Mono"
 
 <div class="card" style="margin-top:22px;border-color:rgba(56,189,248,.45)"><h3 style="margin-top:0">🔴 Kotak Neo Live Connect</h3>
 <p class="sub">Backend server ka URL dalo, phir authenticator app ka 6-digit TOTP dal kar login karo. TOTP sirf login ke liye server ko jata hai, website mein save nahi hota. Roz subah ek baar login lagega.</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap"><input id="backendUrl" placeholder="Backend URL, e.g. https://orderblock-live.up.railway.app" style="flex:2;min-width:260px;background:#0b1220;border:1px solid var(--line);color:white;border-radius:999px;padding:13px 18px">
+<div style="display:flex;gap:10px;flex-wrap:wrap"><input id="backendUrl" value="https://order-block-website-production.up.railway.app" placeholder="Backend URL, e.g. https://orderblock-live.up.railway.app" style="flex:2;min-width:260px;background:#0b1220;border:1px solid var(--line);color:white;border-radius:999px;padding:13px 18px">
 <input id="totpCode" inputmode="numeric" maxlength="6" placeholder="6-digit TOTP" style="flex:1;min-width:140px;background:#0b1220;border:1px solid var(--line);color:white;border-radius:999px;padding:13px 18px">
 <button class="btn" onclick="kotakLogin()">Live connect karo</button><button class="btn ghost" onclick="kotakQuotes()">Live price lao</button></div>
 <p id="kotakStatus" class="sub" style="margin-top:14px">Status: abhi demo data chal raha hai.</p><pre id="kotakOut" style="white-space:pre-wrap;color:#a5f3fc;background:#07111f;border:1px solid var(--line);border-radius:16px;padding:16px;display:none;max-height:320px;overflow:auto"></pre></div>
